@@ -15,7 +15,7 @@ My research is in theory and finance.
 
 ### Research Papers
 
-1. [The Volatility of Marginal Information Rents in Dynamic Mechanism Design](https://dtc1995.github.io/VDMD_Sep.pdf)
+1. [A Second-Order Approach to Dynamic Mechanism Design](https://dtc1995.github.io/VDMD_Sep.pdf)
    
 2. [A Model of the Attention Economy](https://dtc1995.github.io/attention.html). *American Economic Review*. October 2026\
 [video](https://www.youtube.com/watch?v=Rl1nHrpZEIA) • [code](https://doi.org/10.3886/E249982V1)  <span class="award">• FTG Best Job Market Paper Prize (2023)</span>
