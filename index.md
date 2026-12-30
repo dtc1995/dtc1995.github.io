@@ -15,16 +15,16 @@ My research is in theory and finance.
 
 ### Research Papers
 
-1. [A Second-Order Approach to Dynamic Mechanism Design](https://dtc1995.github.io/VDMD_Sep.pdf)
+1. [A Second-Order Approach to Dynamic Mechanism Design](https://dtc1995.github.io/SOA.pdf)
    
-2. [A Model of the Attention Economy](https://dtc1995.github.io/attention.html). *American Economic Review*. October 2026\
+3. [A Model of the Attention Economy](https://dtc1995.github.io/attention.html). *American Economic Review*. October 2026\
 [video](https://www.youtube.com/watch?v=Rl1nHrpZEIA) • [code](https://doi.org/10.3886/E249982V1)  <span class="award">• FTG Best Job Market Paper Prize (2023)</span>
    
 
-3.  [Optimal Exchange Design](https://dtc1995.github.io/OEDrevision.pdf)\
+4.  [Optimal Exchange Design](https://dtc1995.github.io/OEDrevision.pdf)\
     [video](https://www.youtube.com/watch?v=ovJwCV2iux0&t=3157s) <span class="award">• WRDS-TME Best Paper Award (2025) </span>  
 
-4.  [Information Acquisition and Time-Risk Preference](https://dtc1995.github.io/chen-zhong-2025-information-acquisition-and-time-risk-preference.pdf) (with [Weijie Zhong](https://wjzhong.com)). *American Economic Review: Insights*. June 2025
+5.  [Information Acquisition and Time-Risk Preference](https://dtc1995.github.io/chen-zhong-2025-information-acquisition-and-time-risk-preference.pdf) (with [Weijie Zhong](https://wjzhong.com)). *American Economic Review: Insights*. June 2025
  
-5.  [Market Fragmentation](https://www.gsb.stanford.edu/sites/default/files/paper-or-publication/aer.marketfrag.pdf) (with [Darrell Duffie](https://www.darrellduffie.com)). *American Economic Review*. July 2021. [Online Appendix](https://dtc1995.github.io/ChenDuffieOnlineAppendixFeb2021.pdf)
+6.  [Market Fragmentation](https://www.gsb.stanford.edu/sites/default/files/paper-or-publication/aer.marketfrag.pdf) (with [Darrell Duffie](https://www.darrellduffie.com)). *American Economic Review*. July 2021. [Online Appendix](https://dtc1995.github.io/ChenDuffieOnlineAppendixFeb2021.pdf)
 {: reversed="reversed"}
